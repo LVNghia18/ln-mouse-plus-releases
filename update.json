@@ -1,10 +1,9 @@
 {
   "status": "active",
-  "minVersionCode": 1,
+  "minVersionCode": 2,
   "latestVersionCode": 2,
   "latestVersionName": "1.1",
-  "apkUrl": "https://github.com/LVNghia18/ln-mouse-plus-releases/releases/download/v1.1/LN-Mouse-Plus-v1.1.apk",
+  "apkUrl": "https://www.mediafire.com/file/umidjfdl05z4wql/LN-Mouse-Plus-v1.1.apk/file",
   "sha256": "5805ca4b61afb26a7e09d6ad30001c0e0104dc09e07a6667f071603bc4c9e8ce",
-  "notes": "## Bản vá (chưa đổi versionCode)\n\n- Bấm ⚙️ của nút Ai tự động (và Giữ xoay/FPS) bị trễ: bảng cấu hình có hơn 30 dòng (mỗi dòng Button + SeekBar) được dựng hết trong một lần bấm. Giờ `EditorOverlay` dựng phần đầu nhìn thấy ngay, các dòng còn lại xếp hàng `cfgLater` và thêm 4 dòng mỗi khung hình (`startCfgPump`); dựng lại bảng thì hàng đợi cũ bị huỷ (`cfgGen`). Các bảng nhỏ hơn (Tâm ảo, Phóng to, Bấm lần lượt, Joystick, Macro…) không cần.\n- Bớt khựng ở nút/menu: Tâm ảo (đổi kiểu), Bấm lần lượt (đổi chế độ Giữ/Chạm), Phóng to (khóa/mở khóa, đặt về giữa) và hàng chọn icon con trỏ trong menu 🎮 giờ chỉ đổi chữ/màu tại chỗ, không dựng lại cả bảng; Joystick đổi chế độ/loại điều khiển đổi màu nút ngay rồi dựng lại bảng ở khung hình kế (`renderConfigSoon`); vẽ đường ngắm của trình đặt vị trí Macro không còn tạo list mỗi khung hình.\n- Trình sửa Macro: bớt khựng khi bấm Chạm / Vuốt / Sao chép / Xóa / kéo khối. `MacroStudio.sync()` chỉ đo lại layout khi số ngón đổi, chỉ đổi chữ trạng thái khi khác, gộp việc cuộn tới khối; `MacroInspector.bind()` bỏ qua khi dữ liệu không đổi; `MacroTimeline.onDraw` không còn tạo list/RectF/mảng/String.format mỗi khung hình và cache `scale` (hết `pow()` ở mỗi lần đổi mốc → toạ độ).\n- Ẩn chuột xoay cam: thêm `InputInjector.resync()` / `TouchInjector.resync()` (gửi ACTION_CANCEL, xoá ngón) và gọi khi đang LOOK mà cửa sổ game đổi (`InputMonitorService.evaluate`) — sửa lỗi lâu lâu phím và chuột đã gán không bấm được cho tới khi bấm phím hiện chuột.\n- Chuột Shizuku: `MouseGrabber` xoá danh sách thiết bị lỗi mỗi 5 giây để thử lại; bộ đọc tự chạy lại tối đa 5 lần khi gặp exception; `InputMonitorService` tự bỏ cờ `shizukuMouseBroken` và thử lại Shizuku khi hệ thống báo có thiết bị nhập mới/đổi (`InputDeviceListener`, theo sự kiện, không hẹn giờ liên tục); hẹn giờ 8 giây chỉ còn là dự phòng đúng một lần. Toast chỉ báo lần đầu.\n\n- Tắt các thông báo nổi khi đổi chế độ chuột (`InputMonitorService.announce` không còn hiện toast); cảnh báo lỗi vẫn giữ. Tắt thêm các toast thông tin: \"Chạm qua Shizuku/Trợ năng\" khi đổi backend, thông tin Ai tự động, \"Đã chọn icon\".",
-  "message": ""
+  "notes": "Úp lên bản 1.1 giúp mình nha❤️ 1.0 lỗi nhiều quá"
 }
