@@ -1,11 +1,11 @@
 {
   "status": "active",
   "minVersionCode": 2,
-  "latestVersionCode": 4,
-  "latestVersionName": "1.3",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.3.1",
   "apkUrl": "https://www.mediafire.com/file/pt5t9mxxiptk4tx/LN-Mouse-Plus-v1.3.apk/file",
-  "sha256": "23824ffd87d3b6079ee2aa703f805fd46aea33a78eeb9f5ba031098d6037a2f1",
-  "notes": "## 1.3",
+  "sha256": "1479ab1fdf08a9b74e0182caf7829a392aa03a1b338598a6478434eba55e5b42",
+  "notes": "## 1.3.1 update nhỏ, thêm lái xe, fix ẩn chuột xoay cam hỗ trợ game free fire tốt hơn, thêm vài chức năng ở Ẩn chuột xoay cam, thêm vài chức năng linh tinh ở Menu+",
   "message": "Thêm chỉnh Âm thanh, dpi chuột, chia sẻ/nhập CH",
-  "signature": "c58f7663d59321d9d9529ccacfab9acbd251bc665482a65856c438e4b97d3896646ae73c8fdcc57ad89f13d69ed2181bd75c9eabc3cca05630890f1e1228240e"
+  "signature": "7930a278787e88329cbdde329999988182b15973fd20eb067370f06bc2b4a42501555cf1bba221e76266cd02fb8adadb0274c371d78315429abc091176700509"
 }
